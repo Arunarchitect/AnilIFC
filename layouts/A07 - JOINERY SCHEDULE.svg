@@ -1,6 +1,5 @@
-<?xml version="1.0" ?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" id="root" version="1.1" width="1189.0mm" height="841.0mm" viewBox="0 0 1189.0 841.0">
-    <g data-type="titleblock" sodipodi:insensitive="true">
-        <image xlink:href="titleblocks/A0.svg" x="0" y="0" width="1189.0" height="841.0"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:xlink="http://www.w3.org/1999/xlink" id="root" version="1.1" width="1189.0mm" height="841.0mm" viewBox="0 0 1189.0 841.0">
+    <g data-type="titleblock" ns1:insensitive="true">
+        <image xlink:href="titleblocks\A0.svg" x="0" y="0" width="1189.0" height="841.0" />
     </g>
-</svg>
+<g data-type="drawing" data-id="533329" data-drawing="2gZPXAdTrEo8W4QLPgn1Xu"><image data-type="foreground" xlink:href="..\drawings\1-GROUND FLOOR PLAN.svg" x="30.0" y="30.0" width="500.0" height="399.7289972899728" /><image data-type="view-title" xlink:href="assets\view-title.svg" x="30.0" y="434.7289972899728" width="50.222462" height="10.0" /></g><g data-type="drawing" data-id="533330" data-drawing="1rZgoKUQvBkforKOcB___$"><image data-type="foreground" xlink:href="..\drawings\2-FIRST FLOOR  PLAN.svg" x="540.0" y="30.0" width="400.0" height="300.2540220152413" /><image data-type="view-title" xlink:href="assets\view-title.svg" x="540.0" y="335.2540220152413" width="50.222462" height="10.0" /></g><g data-type="drawing" data-id="534113" data-drawing="32O1n$AzXBdRXDjCV_7PSb"><image data-type="foreground" xlink:href="..\drawings\SCHEDULE.svg" x="30.0" y="454.7289972899728" width="479.99996185302734" height="319.7741453699773" /><image data-type="view-title" xlink:href="assets\view-title.svg" x="30.0" y="779.5031426599501" width="50.222462" height="10.0" /></g></svg>
